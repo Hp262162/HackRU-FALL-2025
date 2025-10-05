@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CLIENT_ID</key>
+	<string>74500057151-20g93359k7sehpshkgtd1ubessd1fc2s.apps.googleusercontent.com</string>
+	<key>REVERSED_CLIENT_ID</key>
+	<string>com.googleusercontent.apps.74500057151-20g93359k7sehpshkgtd1ubessd1fc2s</string>
+	<key>API_KEY</key>
+	<string>AIzaSyA5ow1xE4hZFtwNuywAMfGswxLHxe4WyAQ</string>
+	<key>GCM_SENDER_ID</key>
+	<string>74500057151</string>
+	<key>PLIST_VERSION</key>
+	<string>1</string>
+	<key>BUNDLE_ID</key>
+	<string>com.hackru.RUEATS</string>
+	<key>PROJECT_ID</key>
+	<string>rueats-28b88</string>
+	<key>STORAGE_BUCKET</key>
+	<string>rueats-28b88.firebasestorage.app</string>
+	<key>IS_ADS_ENABLED</key>
+	<false></false>
+	<key>IS_ANALYTICS_ENABLED</key>
+	<false></false>
+	<key>IS_APPINVITE_ENABLED</key>
+	<true></true>
+	<key>IS_GCM_ENABLED</key>
+	<true></true>
+	<key>IS_SIGNIN_ENABLED</key>
+	<true></true>
+	<key>GOOGLE_APP_ID</key>
+	<string>1:74500057151:ios:3fb4789d9994611f5e308a</string>
+</dict>
+</plist>
