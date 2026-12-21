@@ -7,7 +7,7 @@ final class ExplorePageVC: UIViewController {
         super.viewDidLoad()
 
         // Initialize API key from your file (kept exactly the same)
-        GMSServices.provideAPIKey("AIzaSyDsQXRoUbAY4S93Hk8EWZYEYjVq5jIcRHk") // your actual API key
+        GMSServices.provideAPIKey(Bundle.main.object(forInfoDictionaryKey: "GMSApiKey") as? String ?? "")  // key comes from Secrets.xcconfig (not committed)
 
         // Camera centered on RU area by default
         let camera = GMSCameraPosition.camera(withLatitude: 40.5230, longitude: -74.4580, zoom: 13.0)

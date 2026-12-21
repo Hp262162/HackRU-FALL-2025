@@ -14,8 +14,8 @@ final class AppDelegate: NSObject, UIApplicationDelegate {
         // Sanity log (you'll see "__FIRAPP_DEFAULT" if good)
         print("Firebase default app:", FirebaseApp.app()?.name ?? "nil")
 
-        // 2) Google Maps – using the exact key you already had in your ExplorePage
-        GMSServices.provideAPIKey("AIzaSyDsQXRoUbAY4S93Hk8EWZYEYjVq5jIcRHk")
+        // 2) Google Maps – API key is injected at build time from Secrets.xcconfig
+        GMSServices.provideAPIKey(Bundle.main.object(forInfoDictionaryKey: "GMSApiKey") as? String ?? "")  // key comes from Secrets.xcconfig (not committed)
 
         return true
     }
